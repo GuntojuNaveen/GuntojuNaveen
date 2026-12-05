@@ -51,12 +51,6 @@
 </a>
 </div>
 
-### My Recent Blogs posts
-
-<!-- BLOG-POST-LIST:START -->
-- [When Terraform Tries to Delete What You Only Wanted to Update](https://medium.com/@tejasmane485/when-terraform-tries-to-delete-what-you-only-wanted-to-update-50e5a6d30914?source=rss-cc9ef120f3a4------2)
-<!-- BLOG-POST-LIST:END -->
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://www.linkedin.com/in/naveen-guntoju-0235b31b0" target="blank"><img src="images/linkedin.png" alt="LinkedIn" width="40" height="30" />
